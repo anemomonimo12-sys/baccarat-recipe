@@ -6,10 +6,10 @@ import os
 
 ENTRY = """Ruby Air: BR540-inspired home blend (original, from public notes only)
 Buy materials from a perfumery supplier; absolutes below are 10% in perfumer's alcohol so they pour by drops.
-One 10 ml spray at 20%: make 2 ml concentrate (about 40 drops): amberwood accord 10, ambroxan 10% in DPG (ambergris facet) 8, jasmine absolute 10% 6, saffron accord 4, fir balsam absolute 10% 4, ethyl maltol 10% (sugar-cane sweetness) 4, cedarwood oil 3, oakmoss absolute 10% 1.
-In a glass vial add base first: ambroxan, amberwood, fir balsam, cedar, oakmoss, ethyl maltol; then jasmine, saffron last. Cap, swirl, rest 48 hours. Add 8 ml perfumer's alcohol (96% ethanol); shake gently.
-Macerate 3-4 weeks cool and dark, shaking daily week one. Settled when the alcohol blast fades and saffron melts into warm amberwood-balsam. Filter only if hazy; rest 48 hours.
-Patch-test first; obey each supplier's skin limits. Wear 1-2 sprays on pulse points, do not rub. Store upright, away from heat/light; flammable.
+One 10 ml spray at 20%: make 2 ml concentrate (40 drops, 0.05 ml each): amberwood accord 10, ambroxan 10% in DPG (ambergris facet) 8, jasmine absolute 10% 6, saffron accord 4, fir balsam absolute 10% 4, ethyl maltol 10% (sugar-cane sweetness) 4, cedarwood oil 3, oakmoss absolute 10% 1.
+In a glass vial add in order, base first: ambroxan, amberwood, fir balsam, cedar, oakmoss, ethyl maltol, then jasmine; saffron last so it stays bright. Cap, swirl, rest 48 hours. Add 8 ml perfumer's alcohol (96% ethanol); shake gently.
+Macerate 3-4 weeks cool/dark; shake daily week one, then weekly, until alcohol harshness fades. Filter if hazy; rest 2 days.
+Patch-test 24h; obey supplier skin limits (esp. oakmoss). Wear 1-2 sprays on pulse points, don't rub. Store upright away from heat/light; flammable.
 """
 
 
